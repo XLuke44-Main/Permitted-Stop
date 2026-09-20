@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+
+# Forge runtime/development data
+run/
+logs/
+*.log
+
+# Eclipse
+bin/
+.settings/
+.metadata/
+.classpath
+.project
+*.launch
+
+# IntelliJ IDEA
+.idea/
+out/
+*.iml
+*.ipr
+*.iws
+
+eclipse/
