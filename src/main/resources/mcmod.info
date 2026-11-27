@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "permittedstop",
+    "name": "Permitted Stop",
+    "description": "Allows configured non-operator players to execute /stop on a dedicated forge 1.12.2 server.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/XLuke44-Main/Permitted-Stop",
+    "updateUrl": "",
+    "authorList": ["XLuke44"],
+    "credits": "",
+    "logoFile": "logo.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
